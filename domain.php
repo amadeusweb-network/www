@@ -7,7 +7,7 @@ domain::add('amadeusweb', __DIR__, false, new domain([
 		'local-base' => 'http://localhost/amadeusweb/%subfol%/',
 		'live-base' => 'https://%subfol%.amadeusweb.in/',
 	],
-	['%folder%www', 'spring', '%folder%by-imran/imran'],
+	['%folder%www', 'spring', '%folder%people/imran'],
 	[
 		'businesses',
 		'shasa',
