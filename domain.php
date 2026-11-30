@@ -1,17 +1,17 @@
 <?php
-domain::add('amadeusweb', __DIR__, false, new domain([
-		'folder' => 'amadeusweb/',
+domain::add('root', __DIR__, false, new domain([
+		'folder' => 'dawn/root/',
 		'heading' => 'AmadeusWeb.in',
-		'local' => 'http://localhost/amadeusweb/%subfol%/%site%/',
+		'local' => 'http://localhost/dawn/root/%subfol%/%site%/',
 		'live' => 'https://%site%.amadeusweb.in/',
-		'local-base' => 'http://localhost/amadeusweb/%subfol%/',
-		'live-base' => 'https://%subfol%.amadeusweb.in/',
+		'local-base' => 'http://localhost/dawn/root/%subfol%/',
+		'live-base' => 'https://sites.amadeusweb.in/root/%subfol%/',
 	],
 	['%folder%www', 'spring', '%folder%people/imran'],
 	[
 		'businesses',
 		'shasa',
-		'people',
+		'team',
 		'initiatives',
 	],
 ));
