@@ -7,7 +7,7 @@ domain::add('root', __DIR__, false, new domain([
 		'local-base' => 'http://localhost/dawn/root/%subfol%/',
 		'live-base' => 'https://sites.amadeusweb.in/root/%subfol%/',
 	],
-	['%folder%www', 'spring', '%folder%people/imran'],
+	['%folder%www', 'spring', '%folder%team/imran'],
 	[
 		'businesses',
 		'shasa',

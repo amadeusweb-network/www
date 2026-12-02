@@ -1,7 +1,10 @@
 <?php
 $all = [];
-foreach (['root'] as $subDomain) {
-	$sites = include_once(__DIR__ . '/../../../' . $subDomain . '/www/sites.php');
+foreach (['root', 'missions', 'people', 'places'] as $subDomain) {
+	$file = __DIR__ . '/../../../' . $subDomain . '/www/sites.php';
+	if (!file_exists($file)) continue;
+	$all[$subDomain] = 'www';
+	$sites = include_once($file);
 	foreach ($sites as $fol => $items)
 		foreach ($items as $item)
 			$all[$item] = $subDomain . '/' . $fol;
